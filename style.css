@@ -1,0 +1,29 @@
+body {
+    font-family: Arial, "Helvetica Neue", Helvetica, sans-serif;;
+    background-color: #bac2ba;
+}
+
+ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+.conteiner {
+    max-width: 960px;
+    margin-left: auto;
+}
+.header { 
+    background: #5e9c5e;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.header .conteiner {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.header__list {
+    display: flex;
+    gap: 30px;
+}
